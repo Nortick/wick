@@ -1,0 +1,554 @@
+{
+  "format_version": 1,
+  "version": 10,
+  "fields": {
+    "tracks": {
+      "type": "group",
+      "label": "Tracks",
+      "fields": {
+        "track1": {
+          "type": "group",
+          "label": "Track 1",
+          "fields": {
+            "t1_mode": {
+              "type": "enum",
+              "label": "Mode",
+              "default": "pomodoro",
+              "options": [
+                {
+                  "value": "off",
+                  "label": "Off"
+                },
+                {
+                  "value": "open",
+                  "label": "Count up"
+                },
+                {
+                  "value": "pomodoro",
+                  "label": "Focus mode (shared)"
+                },
+                {
+                  "value": "deep",
+                  "label": "Countdown"
+                }
+              ],
+              "description": "Focus mode uses the shared Focus mode settings below"
+            },
+            "t1_name": {
+              "type": "string",
+              "label": "Name",
+              "default": "WORK",
+              "min_length": 1,
+              "max_length": 6
+            },
+            "t1_color": {
+              "type": "enum",
+              "label": "Color",
+              "default": "#FF4A3E",
+              "options": [
+                {
+                  "value": "#FF4A3E",
+                  "label": "Red"
+                },
+                {
+                  "value": "#FF7A1A",
+                  "label": "Orange"
+                },
+                {
+                  "value": "#FFB030",
+                  "label": "Amber"
+                },
+                {
+                  "value": "#2DE178",
+                  "label": "Green"
+                },
+                {
+                  "value": "#22D3EE",
+                  "label": "Cyan"
+                },
+                {
+                  "value": "#3C7DFF",
+                  "label": "Blue"
+                },
+                {
+                  "value": "#9B5CFF",
+                  "label": "Purple"
+                },
+                {
+                  "value": "#FF4FA3",
+                  "label": "Pink"
+                }
+              ]
+            },
+            "t1_focus": {
+              "type": "integer",
+              "label": "Countdown, min",
+              "default": 25,
+              "min": 5,
+              "max": 240,
+              "step": 5,
+              "description": "Only for Countdown mode"
+            },
+            "t1_goal_h": {
+              "type": "integer",
+              "label": "Daily goal, h",
+              "default": 8,
+              "min": 0,
+              "max": 16,
+              "step": 1,
+              "description": "0 = no goal"
+            },
+            "t1_auto_days": {
+              "type": "enum",
+              "label": "Auto start",
+              "default": "off",
+              "options": [
+                {
+                  "value": "off",
+                  "label": "Off"
+                },
+                {
+                  "value": "weekdays",
+                  "label": "Mon-Fri"
+                },
+                {
+                  "value": "all",
+                  "label": "Every day"
+                },
+                {
+                  "value": "monsat",
+                  "label": "Mon-Sat"
+                },
+                {
+                  "value": "weekend",
+                  "label": "Sat-Sun"
+                }
+              ]
+            },
+            "t1_auto_time": {
+              "type": "time",
+              "label": "Auto start at",
+              "default": "09:00"
+            }
+          }
+        },
+        "track2": {
+          "type": "group",
+          "label": "Track 2",
+          "fields": {
+            "t2_mode": {
+              "type": "enum",
+              "label": "Mode",
+              "default": "pomodoro",
+              "options": [
+                {
+                  "value": "off",
+                  "label": "Off"
+                },
+                {
+                  "value": "open",
+                  "label": "Count up"
+                },
+                {
+                  "value": "pomodoro",
+                  "label": "Focus mode (shared)"
+                },
+                {
+                  "value": "deep",
+                  "label": "Countdown"
+                }
+              ],
+              "description": "Focus mode uses the shared Focus mode settings below"
+            },
+            "t2_name": {
+              "type": "string",
+              "label": "Name",
+              "default": "SIDE",
+              "min_length": 1,
+              "max_length": 6
+            },
+            "t2_color": {
+              "type": "enum",
+              "label": "Color",
+              "default": "#3C7DFF",
+              "options": [
+                {
+                  "value": "#FF4A3E",
+                  "label": "Red"
+                },
+                {
+                  "value": "#FF7A1A",
+                  "label": "Orange"
+                },
+                {
+                  "value": "#FFB030",
+                  "label": "Amber"
+                },
+                {
+                  "value": "#2DE178",
+                  "label": "Green"
+                },
+                {
+                  "value": "#22D3EE",
+                  "label": "Cyan"
+                },
+                {
+                  "value": "#3C7DFF",
+                  "label": "Blue"
+                },
+                {
+                  "value": "#9B5CFF",
+                  "label": "Purple"
+                },
+                {
+                  "value": "#FF4FA3",
+                  "label": "Pink"
+                }
+              ]
+            },
+            "t2_focus": {
+              "type": "integer",
+              "label": "Countdown, min",
+              "default": 25,
+              "min": 5,
+              "max": 240,
+              "step": 5,
+              "description": "Only for Countdown mode"
+            },
+            "t2_goal_h": {
+              "type": "integer",
+              "label": "Daily goal, h",
+              "default": 4,
+              "min": 0,
+              "max": 16,
+              "step": 1,
+              "description": "0 = no goal"
+            },
+            "t2_auto_days": {
+              "type": "enum",
+              "label": "Auto start",
+              "default": "off",
+              "options": [
+                {
+                  "value": "off",
+                  "label": "Off"
+                },
+                {
+                  "value": "weekdays",
+                  "label": "Mon-Fri"
+                },
+                {
+                  "value": "all",
+                  "label": "Every day"
+                },
+                {
+                  "value": "monsat",
+                  "label": "Mon-Sat"
+                },
+                {
+                  "value": "weekend",
+                  "label": "Sat-Sun"
+                }
+              ]
+            },
+            "t2_auto_time": {
+              "type": "time",
+              "label": "Auto start at",
+              "default": "09:00"
+            }
+          }
+        },
+        "track3": {
+          "type": "group",
+          "label": "Track 3",
+          "fields": {
+            "t3_mode": {
+              "type": "enum",
+              "label": "Mode",
+              "default": "off",
+              "options": [
+                {
+                  "value": "off",
+                  "label": "Off"
+                },
+                {
+                  "value": "open",
+                  "label": "Count up"
+                },
+                {
+                  "value": "pomodoro",
+                  "label": "Focus mode (shared)"
+                },
+                {
+                  "value": "deep",
+                  "label": "Countdown"
+                }
+              ],
+              "description": "Focus mode uses the shared Focus mode settings below"
+            },
+            "t3_name": {
+              "type": "string",
+              "label": "Name",
+              "default": "LEARN",
+              "min_length": 1,
+              "max_length": 6
+            },
+            "t3_color": {
+              "type": "enum",
+              "label": "Color",
+              "default": "#FFB030",
+              "options": [
+                {
+                  "value": "#FF4A3E",
+                  "label": "Red"
+                },
+                {
+                  "value": "#FF7A1A",
+                  "label": "Orange"
+                },
+                {
+                  "value": "#FFB030",
+                  "label": "Amber"
+                },
+                {
+                  "value": "#2DE178",
+                  "label": "Green"
+                },
+                {
+                  "value": "#22D3EE",
+                  "label": "Cyan"
+                },
+                {
+                  "value": "#3C7DFF",
+                  "label": "Blue"
+                },
+                {
+                  "value": "#9B5CFF",
+                  "label": "Purple"
+                },
+                {
+                  "value": "#FF4FA3",
+                  "label": "Pink"
+                }
+              ]
+            },
+            "t3_focus": {
+              "type": "integer",
+              "label": "Countdown, min",
+              "default": 90,
+              "min": 5,
+              "max": 240,
+              "step": 5,
+              "description": "Only for Countdown mode"
+            },
+            "t3_goal_h": {
+              "type": "integer",
+              "label": "Daily goal, h",
+              "default": 1,
+              "min": 0,
+              "max": 16,
+              "step": 1,
+              "description": "0 = no goal"
+            },
+            "t3_auto_days": {
+              "type": "enum",
+              "label": "Auto start",
+              "default": "off",
+              "options": [
+                {
+                  "value": "off",
+                  "label": "Off"
+                },
+                {
+                  "value": "weekdays",
+                  "label": "Mon-Fri"
+                },
+                {
+                  "value": "all",
+                  "label": "Every day"
+                },
+                {
+                  "value": "monsat",
+                  "label": "Mon-Sat"
+                },
+                {
+                  "value": "weekend",
+                  "label": "Sat-Sun"
+                }
+              ]
+            },
+            "t3_auto_time": {
+              "type": "time",
+              "label": "Auto start at",
+              "default": "09:00"
+            }
+          }
+        }
+      }
+    },
+    "focus": {
+      "type": "group",
+      "label": "Focus mode",
+      "fields": {
+        "fm_work": {
+          "type": "integer",
+          "label": "Work, min",
+          "default": 25,
+          "min": 1,
+          "max": 180,
+          "step": 1,
+          "description": "Shared by all tracks in Focus mode"
+        },
+        "fm_short": {
+          "type": "integer",
+          "label": "Short break, min",
+          "default": 5,
+          "min": 1,
+          "max": 60,
+          "step": 1
+        },
+        "fm_long": {
+          "type": "integer",
+          "label": "Long break, min",
+          "default": 15,
+          "min": 1,
+          "max": 90,
+          "step": 1
+        },
+        "fm_every": {
+          "type": "integer",
+          "label": "Long break every N sessions",
+          "default": 4,
+          "min": 2,
+          "max": 12,
+          "step": 1,
+          "description": "Counted over all Focus mode tracks of the day"
+        },
+        "fm_auto": {
+          "type": "boolean",
+          "label": "Auto-start next phase",
+          "default": false,
+          "description": "After a break the next focus starts by itself"
+        }
+      }
+    },
+    "screen": {
+      "type": "group",
+      "label": "Screen",
+      "fields": {
+        "carousel_s": {
+          "type": "integer",
+          "label": "Timer screen, s",
+          "default": 6,
+          "min": 3,
+          "max": 60,
+          "step": 1
+        },
+        "standby": {
+          "type": "enum",
+          "label": "Standby",
+          "default": "bars",
+          "options": [
+            {
+              "value": "bars",
+              "label": "Day in bars"
+            },
+            {
+              "value": "clock",
+              "label": "Clock"
+            }
+          ]
+        },
+        "sleep_min": {
+          "type": "integer",
+          "label": "Screen off after idle, min (0 = never)",
+          "default": 30,
+          "min": 0,
+          "max": 240,
+          "step": 5
+        },
+        "fuse_glow": {
+          "type": "boolean",
+          "label": "Glow along the fuse",
+          "default": true,
+          "description": "A dim liquid of the track colour behind the timer"
+        }
+      }
+    },
+    "breaks": {
+      "type": "group",
+      "label": "Health break",
+      "fields": {
+        "hb_on": {
+          "type": "boolean",
+          "label": "Enabled",
+          "default": true
+        },
+        "hb_every": {
+          "type": "integer",
+          "label": "Every, min of work",
+          "default": 120,
+          "min": 30,
+          "max": 300,
+          "step": 10
+        },
+        "hb_len": {
+          "type": "integer",
+          "label": "Length, min",
+          "default": 10,
+          "min": 1,
+          "max": 60,
+          "step": 1
+        }
+      }
+    },
+    "sound": {
+      "type": "group",
+      "label": "Sound",
+      "fields": {
+        "snd_phase": {
+          "type": "boolean",
+          "label": "Focus and break end",
+          "default": true
+        },
+        "snd_tick": {
+          "type": "boolean",
+          "label": "Tick in last 3 seconds",
+          "default": false
+        },
+        "snd_goal": {
+          "type": "boolean",
+          "label": "Goal reached",
+          "default": true
+        },
+        "snd_quiet": {
+          "type": "boolean",
+          "label": "Quiet at night (22-08)",
+          "default": true
+        }
+      }
+    },
+    "day": {
+      "type": "group",
+      "label": "Day",
+      "fields": {
+        "day_reset_t": {
+          "type": "time",
+          "label": "New day starts at",
+          "default": "04:00"
+        }
+      }
+    },
+    "stats": {
+      "type": "group",
+      "label": "Stats",
+      "fields": {
+        "st_goal": {
+          "type": "boolean",
+          "label": "Goal reached screen",
+          "default": true
+        }
+      }
+    }
+  }
+}

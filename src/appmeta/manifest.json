@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "id": "app.nortick.wick",
+  "name": "WICK",
+  "version": "1.0.0",
+  "api_version": "27.12.0",
+  "description": "Focus timer with tracks, a shared focus mode and a fuse that burns down.",
+  "author": "nortick",
+  "heap_size_kib": 512
+}
