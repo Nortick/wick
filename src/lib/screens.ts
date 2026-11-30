@@ -14,6 +14,7 @@ import {
   twoLines,
   type DisplayElement,
 } from './elements.ts'
+import { dayBars } from './daybars.ts'
 import { burnText, fuseLayers, selectorPreload, timerDigits } from './fuse.ts'
 import { overlays, type Overlay, type OverlayHue } from './overlays.ts'
 import { APP_NAME, app, currentTrack, enabledTracks, trackRgb, ui, wrapIndex } from './state.ts'
@@ -181,6 +182,9 @@ function mainFrame(now: number): Frame {
         { key: 'i' + shown.name, dur: 2400, els: () => [bigText('t1', shown.name, IDLE_GREY)] },
         { key: 'go', dur: 2400, els: () => [bigText('t1', 'START?', IDLE_GREY)] },
       ]
+      // "Day in bars": today's work, hour by hour.
+      const bars = dayBars(now)
+      if (!bars.empty) slides.push({ key: bars.key, dur: 4000, els: bars.els })
       const today = app.day.t.reduce((a, b) => a + b, 0)
       if (today > 60) slides.push({ key: 'tt' + duration(today), dur: 2400, els: () => twoLines(duration(today), 'TODAY', IDLE_GREY) })
       slides.push(

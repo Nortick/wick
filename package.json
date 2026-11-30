@@ -1,7 +1,7 @@
 {
   "name": "wick",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Focus timer for BUSY Bar with tracks, a shared focus mode and a fuse that burns down.",
   "author": "nortick",
   "license": "MIT",

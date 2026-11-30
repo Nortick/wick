@@ -448,6 +448,7 @@
           "type": "enum",
           "label": "Standby",
           "default": "bars",
+          "description": "Day in bars: the idle screens include today's work, one bar per hour in the track colour",
           "options": [
             {
               "value": "bars",
@@ -469,9 +470,9 @@
         },
         "fuse_glow": {
           "type": "boolean",
-          "label": "Glow along the fuse",
+          "label": "Burning fuse",
           "default": true,
-          "description": "A dim liquid of the track colour behind the timer"
+          "description": "Off: no burning fuse, a thin progress bar under the timer instead"
         }
       }
     },

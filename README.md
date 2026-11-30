@@ -12,6 +12,23 @@ Up to 3 tracks, each with its own name, colour and daily goal. Every track runs 
 
 While you work, a fuse in the track colour burns down behind the digits; the burnt part of every text turns dark grey. During a break the fuse is green and fills up like a charge. Phase changes fade through black, the digits turn white and run up to the new time.
 
+## LED
+
+The LED shows what the timer is doing; it changes only at these moments and stays until the next one:
+
+- a track starts, or a pause ends: the track colour;
+- pause: the track colour, dimmed;
+- a focus phase ends, a phase is skipped with a long OK, or a health break starts: green;
+- a break ends: the track colour;
+- a daily goal is reached: amber.
+
+## Standby
+
+When no timer runs, the screen cycles through the track name, START?, today's time and button hints.
+With Standby set to **Day in bars** it also shows today as 24 hourly bars: the height is the minutes worked in that hour,
+the colour is the track worked most in it, and a white mark under the bars shows the current hour (the day starts at
+the "New day starts at" time). With **Clock** it shows only the time.
+
 ## Buttons
 
 | Button | Action |
